@@ -1,0 +1,13 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.spec
+agent_id.txt
+*.png
+cloudflared.exe
+.env
+config.json
+machines.json
+agent_log.txt
+*.exe

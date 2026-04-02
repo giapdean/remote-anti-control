@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pyautogui
+mss
+requests
+pydantic
+Pillow
+pyinstaller
